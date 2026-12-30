@@ -1,0 +1,44 @@
+﻿@page
+@model IndexModel
+
+<form id="predictForm" method="post" enctype="multipart/form-data">
+    <input type="file" id="imageInput" name="file" accept="image/*" />
+    <button type="submit" id="submitBtn">Image Predict</button>
+</form>
+
+<div style="margin-top: 12px;">
+    <img id="previewImg"
+         src="@(Model.UploadedImageDataUrl ?? "")"
+         alt="上傳的圖片"
+         style="max-width: 240px; max-height: 240px; display: @(string.IsNullOrWhiteSpace(Model.UploadedImageDataUrl) ? "none" : "block");" />
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <p style="color: red; margin-top: 12px;">@Model.ErrorMessage</p>
+}
+
+@if (!string.IsNullOrWhiteSpace(Model.PredictedLabel))
+{
+    <div style="margin-top: 12px;">
+        <p>Predicted Label：<strong>@Model.PredictedLabel</strong></p>
+    </div>
+}
+
+<script>
+    document.getElementById("imageInput")?.addEventListener("change", (e) => {
+        const file = e.target.files && e.target.files[0];
+        const img = document.getElementById("previewImg");
+        if (!file || !img) return;
+        img.src = URL.createObjectURL(file);
+        img.style.display = "block";
+    });
+
+    document.getElementById("predictForm")?.addEventListener("submit", () => {
+        const btn = document.getElementById("submitBtn");
+        if (btn) {
+            btn.disabled = true;
+            btn.textContent = "推論中...";
+        }
+    });
+</script>

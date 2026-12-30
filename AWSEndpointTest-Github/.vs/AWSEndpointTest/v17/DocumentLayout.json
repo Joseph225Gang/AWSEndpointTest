@@ -1,0 +1,94 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Visual Studio 2022\\AWSEndpointTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90B79B28-2F10-4EF6-B8A1-68C0930AFBB7}|AWSEndpointTest\\AWSEndpointTest.csproj|c:\\visual studio 2022\\awsendpointtest\\awsendpointtest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90B79B28-2F10-4EF6-B8A1-68C0930AFBB7}|AWSEndpointTest\\AWSEndpointTest.csproj|solutionrelative:awsendpointtest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B79B28-2F10-4EF6-B8A1-68C0930AFBB7}|AWSEndpointTest\\AWSEndpointTest.csproj|c:\\visual studio 2022\\awsendpointtest\\awsendpointtest\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B79B28-2F10-4EF6-B8A1-68C0930AFBB7}|AWSEndpointTest\\AWSEndpointTest.csproj|solutionrelative:awsendpointtest\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B79B28-2F10-4EF6-B8A1-68C0930AFBB7}|AWSEndpointTest\\AWSEndpointTest.csproj|c:\\visual studio 2022\\awsendpointtest\\awsendpointtest\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90B79B28-2F10-4EF6-B8A1-68C0930AFBB7}|AWSEndpointTest\\AWSEndpointTest.csproj|solutionrelative:awsendpointtest\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B79B28-2F10-4EF6-B8A1-68C0930AFBB7}|AWSEndpointTest\\AWSEndpointTest.csproj|c:\\visual studio 2022\\awsendpointtest\\awsendpointtest\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90B79B28-2F10-4EF6-B8A1-68C0930AFBB7}|AWSEndpointTest\\AWSEndpointTest.csproj|solutionrelative:awsendpointtest\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\appsettings.json",
+              "RelativeDocumentMoniker": "AWSEndpointTest\\appsettings.json",
+              "ToolTip": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\appsettings.json",
+              "RelativeToolTip": "AWSEndpointTest\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T03:35:18.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "AWSEndpointTest\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\Pages\\Index.cshtml",
+              "RelativeToolTip": "AWSEndpointTest\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T00:55:10.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "AWSEndpointTest\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\Pages\\Error.cshtml",
+              "RelativeToolTip": "AWSEndpointTest\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T00:55:10.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "AWSEndpointTest\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "AWSEndpointTest\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAFEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T00:38:05.539Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

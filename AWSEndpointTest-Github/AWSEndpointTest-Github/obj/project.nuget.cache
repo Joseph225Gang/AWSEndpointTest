@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "2dujik00Uu8=",
+  "success": true,
+  "projectFilePath": "C:\\Visual Studio 2022\\AWSEndpointTest\\AWSEndpointTest\\AWSEndpointTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\awssdk.core\\4.1.1.1\\awssdk.core.4.1.1.1.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\awssdk.extensions.numerics\\4.1.0\\awssdk.extensions.numerics.4.1.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\awssdk.sagemakerruntime\\4.1.0.2\\awssdk.sagemakerruntime.4.1.0.2.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\system.buffers\\4.6.1\\system.buffers.4.6.1.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\system.io.hashing\\11.0.0\\system.io.hashing.11.0.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}

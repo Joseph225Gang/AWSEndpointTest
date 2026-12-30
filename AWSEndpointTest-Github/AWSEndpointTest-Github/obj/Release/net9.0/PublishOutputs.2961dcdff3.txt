@@ -1,0 +1,17 @@
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\AWSEndpointTest.exe
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\publish\web.config
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\appsettings.Development.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\appsettings.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\publish\appsettings.Development.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\publish\appsettings.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\publish\AWSEndpointTest.deps.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\publish\AWSEndpointTest.runtimeconfig.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\publish\AWSEndpointTest.staticwebassets.endpoints.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\AWSEndpointTest.dll
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\AWSEndpointTest.deps.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\AWSEndpointTest.runtimeconfig.json
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\AWSEndpointTest.pdb
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\AWSSDK.Core.dll
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\AWSSDK.Extensions.Numerics.dll
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\AWSSDK.SageMakerRuntime.dll
+C:\Visual Studio 2022\AWSEndpointTest\AWSEndpointTest\publish\System.IO.Hashing.dll
